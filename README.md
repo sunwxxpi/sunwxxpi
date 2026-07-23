@@ -115,7 +115,7 @@ TOPCIT Lv.3 Certificate (Nov. 2023)<br>
 
 <h3 align="center">👩‍💻 &nbsp My GitHub Stats &nbsp 👩‍💻</h3>
 <p align="center">
-  <img height="180" src="https://github-readme-stats-eight-ruby-46.vercel.app/api/?username=sunwxxpi&show_icons=true&theme=dracula&card_width=400px&line_height=25" alt="GitHub README Stats" />
+  <img height="180" src="https://github-readme-stats-eight-ruby-46.vercel.app/api/?username=sunwxxpi&show_icons=true&v=2&theme=dracula&card_width=400px&line_height=25" alt="GitHub README Stats" />
   <img height="180" src="https://github-readme-streak-stats-sunwxxpi.vercel.app?user=sunwxxpi&theme=dracula&card_width=440" alt="GitHub README Streak Stats" />
 </p>
 <p align="center">
